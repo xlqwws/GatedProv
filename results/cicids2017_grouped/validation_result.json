@@ -1,0 +1,61 @@
+{
+  "protocol": "flow-id-plus-exact-feature-component-grouped-60/20/20",
+  "assignment_sha256": "21fcba6bd8fc369e418dc1b46f3456efd89b7be00ca6e4008ea0814132bad18a",
+  "seed": 13,
+  "device": "cuda",
+  "rows": {
+    "fit": 2749,
+    "validation": 888,
+    "test": 954
+  },
+  "group_overlap": {
+    "fit_validation": 0,
+    "fit_test": 0,
+    "validation_test": 0
+  },
+  "view_feature_dims": {
+    "attribute": 84,
+    "structure": 19,
+    "causal_temporal": 29
+  },
+  "best_epoch": 15,
+  "validation": {
+    "threshold": 0.5,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auprc": 1.0,
+    "mcc": 1.0,
+    "far": 0.0,
+    "tp": 420,
+    "fp": 0,
+    "tn": 468,
+    "fn": 0
+  },
+  "validation_gate_means": {
+    "input": [
+      0.5478013753890991,
+      0.3412594199180603,
+      0.5670087337493896
+    ],
+    "memory": [
+      0.6028829216957092,
+      0.5764521956443787,
+      0.7017358541488647
+    ],
+    "output": [
+      0.5772563815116882,
+      0.5578389167785645,
+      0.6142078638076782
+    ],
+    "view_contribution": [
+      0.3005889654159546,
+      0.36748450994491577,
+      0.3319265842437744
+    ]
+  },
+  "test_evaluated": false,
+  "model_parameters": 297081,
+  "gpu_peak_memory_bytes": 240853504,
+  "training_seconds": 27.1652492
+}

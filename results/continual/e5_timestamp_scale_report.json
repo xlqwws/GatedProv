@@ -1,0 +1,10 @@
+{
+  "divisor": 1000000000.0,
+  "input": "<local-path-redacted>",
+  "max_timestamp": 1557256166.1605732,
+  "min_timestamp": 1557249853.5107994,
+  "output": "<local-path-redacted>",
+  "records": 166776,
+  "timestamp_inversions": 0,
+  "timestamp_unit": "seconds"
+}

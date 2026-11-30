@@ -1,0 +1,4 @@
+method,seed,num_phases,transfer_components,average_f1,average_auprc,average_mcc,average_far,worst_f1,average_ece,average_nll,average_events_per_second,peak_gpu_mb,total_parameters
+gatedprov_im,13,4,fusion+main_classifier,0.411363636,0.406535785,0.428977614,0.003410705,0.266666667,0.003015339,0.010015921,6804.47,824.04,3441717
+gatedprov,13,4,fusion+main_classifier,0.389141414,0.405554312,0.411466975,0.003892710,0.266666667,0.003853045,0.010655141,6288.63,820.97,3441832
+standard_mha,13,4,fusion+main_classifier,0.298923028,0.270639888,0.320993961,0.005892576,0.146341463,0.001704700,0.009285008,6160.14,811.86,3441364

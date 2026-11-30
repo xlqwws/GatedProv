@@ -1,0 +1,8 @@
+{
+  "datasets": 6,
+  "seed": 13,
+  "mean_f1": 0.9850102403798165,
+  "mean_auprc": 0.9951270658720553,
+  "wins_vs_best_existing": 2,
+  "output": "<local-path-redacted>"
+}

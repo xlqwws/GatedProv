@@ -1,0 +1,75 @@
+{
+  "dataset": "StreamSpot",
+  "protocol": "nested_stratified_graph_level_cross_validation",
+  "metadata": {
+    "raw_source": "<local-path-redacted>",
+    "raw_lines_scanned": 89770902,
+    "graphs": 600,
+    "label_rule": "graph_id 300-399 attack; all other graph_ids benign",
+    "id_leakage_control": "unit_id/graph_id are excluded from numeric features"
+  },
+  "feature_views": {
+    "attribute": [
+      "node_a_rate",
+      "node_c_rate",
+      "node_d_rate",
+      "node_f_rate",
+      "node_g_rate",
+      "node_h_rate",
+      "node_e_rate",
+      "node_b_rate"
+    ],
+    "structure": [
+      "edge_count",
+      "node_count",
+      "density_proxy"
+    ],
+    "causal": [
+      "type_entropy",
+      "edge_p_rate",
+      "edge_j_rate",
+      "edge_t_rate",
+      "edge_u_rate",
+      "edge_q_rate",
+      "edge_n_rate",
+      "edge_v_rate",
+      "edge_C_rate",
+      "edge_G_rate",
+      "edge_E_rate",
+      "edge_m_rate",
+      "edge_F_rate",
+      "edge_k_rate",
+      "edge_s_rate",
+      "edge_l_rate",
+      "edge_o_rate",
+      "edge_H_rate",
+      "edge_w_rate",
+      "edge_r_rate",
+      "edge_A_rate",
+      "edge_z_rate",
+      "edge_y_rate",
+      "edge_i_rate",
+      "edge_B_rate",
+      "edge_x_rate",
+      "edge_D_rate"
+    ]
+  },
+  "blocked_features": [
+    "unit_id",
+    "sample_key",
+    "graph_id",
+    "group",
+    "label",
+    "content_hash"
+  ],
+  "folds": 5,
+  "seed": 13,
+  "fusions": [
+    "gatedprov",
+    "standard_mha",
+    "average"
+  ],
+  "threshold_selection": "inner-validation max-F1 only",
+  "checkpoint_selection": "inner-validation AUPRC only",
+  "standardization": "fit on inner-train graph fold only"
+}

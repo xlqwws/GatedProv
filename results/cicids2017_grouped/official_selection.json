@@ -1,0 +1,25 @@
+{
+  "dataset": "CICIDS2017 weekday metadata-rich subset",
+  "selected_run": "cicids_session_evidence_seed13",
+  "selected_checkpoint": "session_evidence_gatedprov.pt",
+  "selection_status": "official_clean_independent_test",
+  "seed": 13,
+  "threshold": 0.5,
+  "validation_f1": 1.0,
+  "test_precision": 1.0,
+  "test_recall": 0.9854721549636803,
+  "test_f1": 0.9926829268292683,
+  "test_auprc": 1.0,
+  "test_mcc": 0.9872500130992374,
+  "test_far": 0.0,
+  "test_confusion": {
+    "tp": 407,
+    "fp": 0,
+    "tn": 541,
+    "fn": 6
+  },
+  "assignment_sha256": "21fcba6bd8fc369e418dc1b46f3456efd89b7be00ca6e4008ea0814132bad18a",
+  "test_tuning": false,
+  "robust_post_test_checkpoint_selected": false,
+  "note": "The later perfect-score robustness checkpoint is retained only as a post-test exploratory artifact and is excluded from main-paper claims."
+}
