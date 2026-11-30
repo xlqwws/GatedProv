@@ -1,0 +1,16 @@
+name: gatedprov
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=1.13.1
+  - pytorch-cuda=11.7
+  - pyyaml=6.0
+  - numpy
+  - pandas
+  - scikit-learn
+  - pip
+  - pip:
+      - torch-geometric==2.5.2
