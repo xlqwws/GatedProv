@@ -1,0 +1,85 @@
+data:
+  graph_root: "D:/dataset/graphs_hv_behavior_multiclass"
+  validation_fraction: 0.20
+  datasets:
+    - cicids2017
+  blocked_static:
+    # Two-flow contiguous blocks keep even the smallest 11-flow attack session
+    # represented across the fixed 3/1/1 cycle without label-aware sampling.
+    block_size: 2
+    fit_blocks: 3
+    validation_blocks: 1
+    test_blocks: 1
+
+model:
+  dimension: 96
+  heads: 4
+  dropout: 0.05
+  attribute_token_dim: 12
+  attribute_hidden_dim: 256
+  structural_layers: 3
+  structural_node_embedding_dim: 48
+  structural_edge_embedding_dim: 48
+  temporal_memory_dim: 96
+  temporal_message_dim: 96
+  temporal_time_dim: 32
+  temporal_event_embedding_dim: 32
+  temporal_feature_embedding_dim: 96
+  temporal_block_size: 512
+  temporal_bptt_blocks: 1
+  classifier_hidden_dim: 192
+  fusion_type: gatedprov
+  readout_type: learned_attention
+  dynamic_consistency_hidden_dim: 96
+  dynamic_consistency_temperature: 0.25
+  dynamic_minimum_reliability: 0.10
+  dynamic_reliability_score_strength: 0.75
+  dynamic_reliability_readout_strength: 0.75
+  dynamic_decision_mixture: false
+  raw_expert_hidden_dim: 384
+  raw_expert_bins: 15
+  raw_multiclass_decision: true
+  raw_expert_additive_interactions: true
+
+training:
+  seed: 13
+  epochs: 80
+  patience: 15
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  gradient_clip: 3.0
+  amp: true
+  node_mask_ratio: 0.10
+  edge_mask_ratio: 0.10
+  feature_mask_ratio: 0.05
+
+loss:
+  focal_gamma: 1.0
+  positive_weight_min: 0.0001
+  positive_weight_max: 20.0
+  lambda_struct_node: 0.03
+  lambda_struct_edge: 0.05
+  lambda_temporal: 0.05
+  lambda_attribute: 0.03
+  lambda_view_detection: 0.08
+  lambda_ranking: 0.10
+  lambda_dynamic_consistency: 0.002
+  lambda_reliability: 0.02
+  lambda_raw_expert: 0.50
+  lambda_raw_multiclass: 0.40
+  loss_mode: focal
+  raw_loss_mode: balanced_focal
+  balanced_focal_gamma: 1.0
+  balanced_focal_mix: 0.65
+
+dataset_overrides:
+  cicids2017:
+    epochs: 80
+    patience: 15
+    checkpoint_metric: f1
+    raw_pretrain_epochs: 60
+    raw_pretrain_batch_size: 1024
+    raw_pretrain_learning_rate: 0.0008
+
+output:
+  root: outputs/cicids_improved_static
