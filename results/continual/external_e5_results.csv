@@ -1,3 +1,0 @@
-method,protocol,average_continual_f1,worst_phase_f1,average_continual_auprc,worst_phase_auprc,average_ece,average_brier,average_nll,final_forgetting,average_adaptation_gain
-GatedProv + ranking-aware adapter,e5_attack_window_seconds_earlystop,0.19642857142857145,0.0,0.2751012342966097,0.1363680179469653,0.04341022759670824,0.030425463681179387,0.08927893881429698,0.0,0.0
-Standard MHA,e5_attack_window_seconds_earlystop,0.18813131313131312,0.0,0.24145543973495812,0.1258784893267652,0.13184640337273945,0.06421215951810767,0.20672971259445838,0.0,0.0

@@ -1,3 +1,0 @@
-split,condition,precision,recall,f1,auprc,mcc,far,tp,fp,tn,fn,threshold,status
-validation,clean,1.0,1.0,1.0,1.0,1.0,0.0,420,0,468,0,0.5,model_selection
-test,clean,1.0,0.9854721549636803,0.9926829268292683,1.0,0.9872500130992374,0.0,407,0,541,6,0.5,official_independent_test

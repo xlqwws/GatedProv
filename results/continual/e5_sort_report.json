@@ -1,8 +1,0 @@
-{
-  "chunks": 4,
-  "input_timestamp_inversions": 666,
-  "max_timestamp": 1.5572561661605732e+18,
-  "min_timestamp": 1.5572498535107994e+18,
-  "output_timestamp_inversions": 0,
-  "records": 166776
-}
