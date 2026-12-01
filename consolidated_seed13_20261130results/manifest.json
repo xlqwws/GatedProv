@@ -1,0 +1,26 @@
+{
+  "main_run": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_main_seed13_20261130\\summary.csv",
+  "loo_runs": {
+    "cicids2017": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_cicids_seed13\\summary.csv",
+    "cic_unsw_nb15": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_unsw_seed13\\summary.csv",
+    "bccc_darknet": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_bccc_seed13\\summary.csv",
+    "cic_encrypted": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_cicenc_seed13\\summary.csv",
+    "hikari": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_hikari_seed13\\summary.csv",
+    "mendeley_encrypted": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_mendeley_seed13\\summary.csv"
+  },
+  "bccc_attribute_fix": "D:\\model code\\design paper10\\release\\GatedProv_GitHub_20261130\\outputs\\traffic_static\\scio_aligned\\formal_loo_bccc_attribute_fix_seed13\\summary.csv",
+  "main_rows": 6,
+  "ablation_rows": 78,
+  "fusion_rows": 24,
+  "ladder_rows": 48,
+  "baseline_rows": 36,
+  "robustness_rows": 96,
+  "multiclass_rows": 6,
+  "efficiency_rows": 6,
+  "explanation_rows": 6,
+  "sensitivity_rows": 7,
+  "temperature_calibration_rows": 6,
+  "checkpoint_hashes": 6,
+  "failures": 0,
+  "seed": 13
+}
