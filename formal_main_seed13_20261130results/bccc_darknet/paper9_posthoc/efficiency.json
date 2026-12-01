@@ -1,0 +1,17 @@
+{
+  "trainable_parameters": 1926436,
+  "total_parameters": 1926436,
+  "checkpoint_mb": 7.441471099853516,
+  "test_windows": 7,
+  "test_edges": 1578,
+  "test_flows": 1585.0,
+  "mean_window_latency_ms": 21.069585714285616,
+  "p95_window_latency_ms": 28.055220000000247,
+  "events_per_second": 10699.24081495946,
+  "flows_per_second": 10746.702592972588,
+  "gpu_peak_mb": 51.09814453125,
+  "dataset": "bccc_darknet",
+  "variant": "paper9_full",
+  "training_seconds": 13.379931,
+  "training_gpu_peak_mb": 96.9990234375
+}

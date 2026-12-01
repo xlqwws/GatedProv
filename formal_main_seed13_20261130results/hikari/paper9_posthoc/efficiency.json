@@ -1,0 +1,17 @@
+{
+  "trainable_parameters": 1924757,
+  "total_parameters": 1924757,
+  "checkpoint_mb": 7.435062408447266,
+  "test_windows": 3,
+  "test_edges": 29340,
+  "test_flows": 45651.0,
+  "mean_window_latency_ms": 73.83483333333392,
+  "p95_window_latency_ms": 88.29926000000015,
+  "events_per_second": 132457.80559762788,
+  "flows_per_second": 206095.1357647345,
+  "gpu_peak_mb": 441.65283203125,
+  "dataset": "hikari",
+  "variant": "paper9_full",
+  "training_seconds": 15.4921109,
+  "training_gpu_peak_mb": 1929.16162109375
+}

@@ -1,0 +1,17 @@
+{
+  "trainable_parameters": 1898444,
+  "total_parameters": 1898444,
+  "checkpoint_mb": 7.330814361572266,
+  "test_windows": 1,
+  "test_edges": 17278,
+  "test_flows": 18079.0,
+  "mean_window_latency_ms": 136.0178000000003,
+  "p95_window_latency_ms": 136.0178000000003,
+  "events_per_second": 127027.49199001868,
+  "flows_per_second": 132916.42711468617,
+  "gpu_peak_mb": 382.880859375,
+  "dataset": "cicids2017",
+  "variant": "paper9_full",
+  "training_seconds": 129.39335499999999,
+  "training_gpu_peak_mb": 2936.5673828125
+}

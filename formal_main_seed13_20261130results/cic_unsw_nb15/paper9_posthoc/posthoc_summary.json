@@ -1,0 +1,40 @@
+{
+  "dataset": "cic_unsw_nb15",
+  "variant": "paper9_full",
+  "checkpoint": "outputs\\traffic_static\\scio_aligned\\formal_main_seed13_20261130\\cic_unsw_nb15\\paper9_full\\best_model.pt",
+  "threshold_source": "validation_only",
+  "validation_threshold": 0.5031716525554657,
+  "test_f1": 0.9874331698175605,
+  "test_auprc": 0.9933916656051469,
+  "multiclass": {
+    "status": "ok",
+    "num_classes": 10,
+    "accuracy": 0.9404016387037719,
+    "macro_f1": 0.518903473971703,
+    "weighted_f1": 0.9371739795710413,
+    "support": 89583.0
+  },
+  "robustness_conditions": 16,
+  "explanation_edges": 320,
+  "counterfactuals": 3,
+  "edge_counterfactuals": 960,
+  "feature_importance_rows": 71,
+  "trace_edges": 43,
+  "efficiency": {
+    "trainable_parameters": 1889874,
+    "total_parameters": 1889874,
+    "checkpoint_mb": 7.297245025634766,
+    "test_windows": 5,
+    "test_edges": 30005,
+    "test_flows": 89583.0,
+    "mean_window_latency_ms": 47.099380000000224,
+    "p95_window_latency_ms": 53.93170000000005,
+    "events_per_second": 127411.44363259073,
+    "flows_per_second": 380399.91184597154,
+    "gpu_peak_mb": 218.44921875,
+    "dataset": "cic_unsw_nb15",
+    "variant": "paper9_full",
+    "training_seconds": 40.1637044,
+    "training_gpu_peak_mb": 1007.95458984375
+  }
+}

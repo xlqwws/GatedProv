@@ -1,0 +1,17 @@
+{
+  "dataset": "cicids2017",
+  "temperature": 1.0105317831039429,
+  "validation_nll_before": 0.028301388571561177,
+  "validation_nll_after": 0.02829815909354859,
+  "threshold_before": 0.5816110074520111,
+  "threshold_after": 0.580775440103122,
+  "test_ece_before": 0.003245594729752952,
+  "test_ece_after": 0.003720838773375656,
+  "test_brier_before": 0.008992627555637879,
+  "test_brier_after": 0.008987517490991637,
+  "test_nll_before": 0.02851320537571798,
+  "test_nll_after": 0.028519271382564725,
+  "test_f1_before": 0.9735603042375951,
+  "test_f1_after": 0.9735603042375951,
+  "selection_scope": "temperature_fit_on_validation_only"
+}

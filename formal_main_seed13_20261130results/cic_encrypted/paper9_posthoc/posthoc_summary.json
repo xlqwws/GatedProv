@@ -1,0 +1,40 @@
+{
+  "dataset": "cic_encrypted",
+  "variant": "paper9_full",
+  "checkpoint": "outputs\\traffic_static\\scio_aligned\\formal_main_seed13_20261130\\cic_encrypted\\paper9_full\\best_model.pt",
+  "threshold_source": "validation_only",
+  "validation_threshold": 0.4187129328784067,
+  "test_f1": 0.9501266486155997,
+  "test_auprc": 0.9944895816513593,
+  "multiclass": {
+    "status": "ok",
+    "num_classes": 6,
+    "accuracy": 0.9105666646650253,
+    "macro_f1": 0.9163502846448383,
+    "weighted_f1": 0.9120212760838615,
+    "support": 49959.0
+  },
+  "robustness_conditions": 16,
+  "explanation_edges": 192,
+  "counterfactuals": 3,
+  "edge_counterfactuals": 576,
+  "feature_importance_rows": 48,
+  "trace_edges": 42,
+  "efficiency": {
+    "trainable_parameters": 1855809,
+    "total_parameters": 1855809,
+    "checkpoint_mb": 7.163455963134766,
+    "test_windows": 3,
+    "test_edges": 11103,
+    "test_flows": 49959.0,
+    "mean_window_latency_ms": 35.88446666666675,
+    "p95_window_latency_ms": 37.87961999999991,
+    "events_per_second": 103136.54747550914,
+    "flows_per_second": 464072.66282346763,
+    "gpu_peak_mb": 136.796875,
+    "dataset": "cic_encrypted",
+    "variant": "paper9_full",
+    "training_seconds": 17.213153500000004,
+    "training_gpu_peak_mb": 581.5
+  }
+}

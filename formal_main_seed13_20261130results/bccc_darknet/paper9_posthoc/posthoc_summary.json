@@ -1,0 +1,40 @@
+{
+  "dataset": "bccc_darknet",
+  "variant": "paper9_full",
+  "checkpoint": "outputs\\traffic_static\\scio_aligned\\formal_main_seed13_20261130\\bccc_darknet\\paper9_full\\best_model.pt",
+  "threshold_source": "validation_only",
+  "validation_threshold": 0.7291869223117828,
+  "test_f1": 0.9978641606151218,
+  "test_auprc": 0.9997207243236514,
+  "multiclass": {
+    "status": "ok",
+    "num_classes": 5,
+    "accuracy": 0.8227129337539432,
+    "macro_f1": 0.7435804693110417,
+    "weighted_f1": 0.8205346463802599,
+    "support": 1585.0
+  },
+  "robustness_conditions": 16,
+  "explanation_edges": 433,
+  "counterfactuals": 3,
+  "edge_counterfactuals": 1299,
+  "feature_importance_rows": 96,
+  "trace_edges": 33,
+  "efficiency": {
+    "trainable_parameters": 1926436,
+    "total_parameters": 1926436,
+    "checkpoint_mb": 7.441471099853516,
+    "test_windows": 7,
+    "test_edges": 1578,
+    "test_flows": 1585.0,
+    "mean_window_latency_ms": 21.069585714285616,
+    "p95_window_latency_ms": 28.055220000000247,
+    "events_per_second": 10699.24081495946,
+    "flows_per_second": 10746.702592972588,
+    "gpu_peak_mb": 51.09814453125,
+    "dataset": "bccc_darknet",
+    "variant": "paper9_full",
+    "training_seconds": 13.379931,
+    "training_gpu_peak_mb": 96.9990234375
+  }
+}
