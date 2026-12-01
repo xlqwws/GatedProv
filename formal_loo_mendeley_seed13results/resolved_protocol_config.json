@@ -1,0 +1,160 @@
+{
+  "protocol": {
+    "name": "gatedprov_scio_aligned_v1",
+    "seed": 13,
+    "test_evaluations_per_locked_model": 1,
+    "allow_test_tuning": false,
+    "public_fusion_table_excludes_standard_mha": true
+  },
+  "model_overrides": {
+    "raw_expert_type": "empirical_bayes",
+    "raw_expert_bins": 24,
+    "raw_expert_smoothing": 1.0,
+    "raw_expert_token_dim": 8,
+    "raw_expert_evidence_target": "binary_edge"
+  },
+  "training_overrides": {
+    "raw_pretrain_epochs": 10,
+    "raw_pretrain_batch_size": 4096,
+    "raw_pretrain_learning_rate": 0.0005
+  },
+  "data": {
+    "graph_root": "D:/dataset/graphs_hv_behavior_multiclass",
+    "validation_fraction": 0.2,
+    "preserve_order": true,
+    "datasets": [
+      "cicids2017",
+      "cic_unsw_nb15",
+      "bccc_darknet",
+      "cic_encrypted",
+      "hikari",
+      "mendeley_encrypted"
+    ]
+  },
+  "selection": {
+    "default_checkpoint_metric": "auprc",
+    "threshold_source": "validation",
+    "threshold_objective": "f1",
+    "calibration_source": "validation",
+    "calibration_method": "temperature_scaling"
+  },
+  "groups": {
+    "main": {
+      "variants": [
+        "paper9_full"
+      ]
+    },
+    "leave_one_out": {
+      "variants": [
+        "paper9_full",
+        "paper9_w_o_attribute",
+        "paper9_w_o_structure",
+        "paper9_w_o_causal",
+        "no_dynamic_consistency",
+        "no_dynamic_controller",
+        "no_gated_fusion",
+        "no_adaptive_feedforward",
+        "no_input_gate",
+        "no_memory_gate",
+        "no_output_gate",
+        "paper9_no_multiscale_router",
+        "paper9_single_memory_tgn"
+      ],
+      "equal_budget": true,
+      "epochs": 8,
+      "raw_pretrain_epochs": 5
+    },
+    "component_ladder": {
+      "variants": [
+        "paper9_topo",
+        "paper9_tempo",
+        "paper9_axiom",
+        "paper9_topo_tempo",
+        "paper9_topo_tempo_axiom",
+        "paper9_topo_tempo_axiom_consistency",
+        "dynamic_fusion",
+        "paper9_full"
+      ],
+      "equal_budget": true,
+      "epochs": 8,
+      "raw_pretrain_epochs": 5
+    },
+    "fusion": {
+      "variants": [
+        "paper9_average",
+        "paper9_static_stgan",
+        "paper9_post_softmax",
+        "paper9_full"
+      ],
+      "epochs": 8,
+      "raw_pretrain_epochs": 5
+    },
+    "robustness": {
+      "attacks": [
+        "feature_mimicry",
+        "topology_churn",
+        "timing_spread",
+        "edge_type_camouflage",
+        "adaptive_multimodal"
+      ],
+      "budgets": [
+        0.05,
+        0.1,
+        0.2
+      ]
+    },
+    "efficiency": {
+      "warmup_steps": 5,
+      "latency_repeats": 20
+    },
+    "sensitivity": {
+      "representative_dataset": "cic_unsw_nb15",
+      "dimensions": [
+        64,
+        96,
+        128
+      ],
+      "mask_ratios": [
+        0.05,
+        0.15,
+        0.25
+      ],
+      "consistency_weights": [
+        0.0,
+        0.002,
+        0.01
+      ]
+    }
+  },
+  "reporting": {
+    "binary_metrics": [
+      "precision",
+      "recall",
+      "f1",
+      "auprc",
+      "auroc",
+      "mcc",
+      "far",
+      "ece",
+      "brier"
+    ],
+    "multiclass_metrics": [
+      "macro_f1",
+      "weighted_f1",
+      "macro_auprc",
+      "per_class_recall"
+    ],
+    "save_predictions": true,
+    "save_checkpoint": true,
+    "save_resolved_config": true,
+    "save_failure_manifest": true
+  },
+  "historical_f1_reference_only": {
+    "cicids2017": 0.947597,
+    "cic_unsw_nb15": 0.972908,
+    "bccc_darknet": 0.995723,
+    "cic_encrypted": 0.999418,
+    "hikari": 0.998876,
+    "mendeley_encrypted": 0.992805
+  }
+}
