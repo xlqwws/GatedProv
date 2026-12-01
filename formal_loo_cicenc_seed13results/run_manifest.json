@@ -1,0 +1,26 @@
+{
+  "group": "leave_one_out",
+  "datasets": [
+    "cic_encrypted"
+  ],
+  "variants": [
+    "paper9_full",
+    "paper9_w_o_attribute",
+    "paper9_w_o_structure",
+    "paper9_w_o_causal",
+    "no_dynamic_consistency",
+    "no_dynamic_controller",
+    "no_gated_fusion",
+    "no_adaptive_feedforward",
+    "no_input_gate",
+    "no_memory_gate",
+    "no_output_gate",
+    "paper9_no_multiscale_router",
+    "paper9_single_memory_tgn"
+  ],
+  "device": "cuda",
+  "quick": false,
+  "epochs_override": 8,
+  "raw_pretrain_epochs": 5,
+  "selection_scope": "fit_and_validation_only"
+}
