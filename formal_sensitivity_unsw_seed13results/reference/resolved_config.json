@@ -1,0 +1,114 @@
+{
+  "data": {
+    "graph_root": "D:/dataset/graphs_hv_behavior_multiclass",
+    "validation_fraction": 0.2,
+    "datasets": [
+      "cicids2017",
+      "cic_unsw_nb15",
+      "bccc_darknet",
+      "cic_encrypted",
+      "hikari",
+      "mendeley_encrypted"
+    ]
+  },
+  "model": {
+    "dimension": 96,
+    "heads": 4,
+    "dropout": 0.1,
+    "attribute_token_dim": 12,
+    "attribute_hidden_dim": 192,
+    "structural_layers": 3,
+    "structural_node_embedding_dim": 48,
+    "structural_edge_embedding_dim": 32,
+    "temporal_memory_dim": 96,
+    "temporal_message_dim": 96,
+    "temporal_time_dim": 32,
+    "temporal_event_embedding_dim": 24,
+    "temporal_feature_embedding_dim": 64,
+    "temporal_block_size": 1024,
+    "temporal_bptt_blocks": 1,
+    "classifier_hidden_dim": 128,
+    "fusion_type": "gatedprov",
+    "readout_type": "learned_attention",
+    "dynamic_consistency_hidden_dim": 64,
+    "dynamic_consistency_temperature": 0.25,
+    "dynamic_minimum_reliability": 0.1,
+    "dynamic_reliability_score_strength": 0.5,
+    "dynamic_reliability_readout_strength": 0.5,
+    "dynamic_decision_mixture": false,
+    "raw_expert_hidden_dim": 256,
+    "raw_expert_bins": 24,
+    "raw_multiclass_decision": false,
+    "raw_expert_additive_interactions": false,
+    "recommended_variant": "no_relation_router",
+    "recommended_dynamic_protocol": "validation_auprc_safe_activation",
+    "raw_expert_type": "empirical_bayes",
+    "raw_expert_smoothing": 1.0,
+    "raw_expert_token_dim": 8,
+    "raw_expert_evidence_target": "binary_edge"
+  },
+  "training": {
+    "seed": 13,
+    "epochs": 15,
+    "patience": 4,
+    "learning_rate": 0.0004,
+    "weight_decay": 0.0001,
+    "gradient_clip": 3.0,
+    "amp": true,
+    "node_mask_ratio": 0.15,
+    "edge_mask_ratio": 0.15,
+    "feature_mask_ratio": 0.1,
+    "raw_pretrain_epochs": 3,
+    "raw_pretrain_batch_size": 4096,
+    "raw_pretrain_learning_rate": 0.0005
+  },
+  "loss": {
+    "focal_gamma": 2.0,
+    "positive_weight_min": 0.0001,
+    "positive_weight_max": 20.0,
+    "lambda_struct_node": 0.05,
+    "lambda_struct_edge": 0.1,
+    "lambda_temporal": 0.1,
+    "lambda_attribute": 0.05,
+    "lambda_view_detection": 0.1,
+    "lambda_ranking": 0.05,
+    "lambda_dynamic_consistency": 0.002,
+    "lambda_reliability": 0.02,
+    "lambda_raw_expert": 0.2,
+    "lambda_raw_multiclass": 0.35,
+    "loss_mode": "focal",
+    "raw_loss_mode": "balanced_focal",
+    "balanced_focal_gamma": 1.25,
+    "balanced_focal_mix": 0.8
+  },
+  "dataset_overrides": {
+    "bccc_darknet": {
+      "epochs": 25,
+      "patience": 6
+    },
+    "cicids2017": {
+      "epochs": 120,
+      "patience": 20,
+      "checkpoint_metric": "f1",
+      "raw_pretrain_epochs": 25,
+      "raw_pretrain_batch_size": 4096,
+      "raw_pretrain_learning_rate": 0.0005
+    },
+    "cic_unsw_nb15": {
+      "epochs": 15,
+      "raw_pretrain_epochs": 3
+    },
+    "cic_encrypted": {
+      "epochs": 15
+    },
+    "hikari": {
+      "epochs": 18
+    },
+    "mendeley_encrypted": {
+      "epochs": 15
+    }
+  },
+  "output": {
+    "root": "outputs/traffic_static"
+  }
+}

@@ -1,0 +1,57 @@
+[sensitivity] reference
+[raw-pretrain] epoch 1 loss=0.299772
+[raw-pretrain] epoch 3 loss=0.156124
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9894 auprc=0.9969 loss=0.2311 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9894 auprc=0.9973 loss=0.1916 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9899 auprc=0.9974 loss=0.1756 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9899 auprc=0.9975 loss=0.1649 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9899 auprc=0.9976 loss=0.1567 time=2.8s
+[sensitivity] dimension_64
+[raw-pretrain] epoch 1 loss=0.280822
+[raw-pretrain] epoch 3 loss=0.151906
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9893 auprc=0.9971 loss=0.2332 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9898 auprc=0.9975 loss=0.1947 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9898 auprc=0.9976 loss=0.1751 time=3.0s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9898 auprc=0.9976 loss=0.1642 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9899 auprc=0.9978 loss=0.1568 time=2.6s
+[sensitivity] dimension_128
+[raw-pretrain] epoch 1 loss=0.294682
+[raw-pretrain] epoch 3 loss=0.153641
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9894 auprc=0.9970 loss=0.2233 time=2.9s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9898 auprc=0.9972 loss=0.1876 time=3.0s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9899 auprc=0.9974 loss=0.1704 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9898 auprc=0.9976 loss=0.1600 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9899 auprc=0.9978 loss=0.1535 time=2.9s
+[sensitivity] mask_ratio_0.05
+[raw-pretrain] epoch 1 loss=0.299772
+[raw-pretrain] epoch 3 loss=0.156124
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9894 auprc=0.9969 loss=0.2299 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9894 auprc=0.9973 loss=0.1903 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9899 auprc=0.9974 loss=0.1746 time=3.1s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9899 auprc=0.9975 loss=0.1639 time=2.9s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9900 auprc=0.9976 loss=0.1559 time=2.7s
+[sensitivity] mask_ratio_0.25
+[raw-pretrain] epoch 1 loss=0.299772
+[raw-pretrain] epoch 3 loss=0.156124
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9894 auprc=0.9969 loss=0.2316 time=2.9s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9894 auprc=0.9973 loss=0.1935 time=2.9s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9899 auprc=0.9974 loss=0.1772 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9899 auprc=0.9975 loss=0.1670 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9900 auprc=0.9976 loss=0.1586 time=3.0s
+[sensitivity] consistency_0
+[raw-pretrain] epoch 1 loss=0.299772
+[raw-pretrain] epoch 3 loss=0.156124
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9894 auprc=0.9969 loss=0.2298 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9894 auprc=0.9973 loss=0.1903 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9899 auprc=0.9974 loss=0.1743 time=2.9s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9898 auprc=0.9975 loss=0.1637 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9899 auprc=0.9976 loss=0.1556 time=2.7s
+[sensitivity] consistency_0.01
+[raw-pretrain] epoch 1 loss=0.299772
+[raw-pretrain] epoch 3 loss=0.156124
+[cic_unsw_nb15/paper9_full] epoch 1 f1=0.9894 auprc=0.9969 loss=0.2365 time=2.9s
+[cic_unsw_nb15/paper9_full] epoch 2 f1=0.9894 auprc=0.9973 loss=0.1968 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 3 f1=0.9899 auprc=0.9974 loss=0.1810 time=2.7s
+[cic_unsw_nb15/paper9_full] epoch 4 f1=0.9899 auprc=0.9975 loss=0.1697 time=2.8s
+[cic_unsw_nb15/paper9_full] epoch 5 f1=0.9899 auprc=0.9976 loss=0.1613 time=2.9s
+summary=D:\model code\design paper10\release\GatedProv_GitHub_20261130\outputs\traffic_static\scio_aligned\formal_sensitivity_unsw_seed13\summary.csv
