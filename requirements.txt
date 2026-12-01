@@ -1,8 +1,0 @@
-# GatedProv uses PyTorch Geometric (not DGL). For the fully pinned CUDA 11.7
-# setup used in validation, create the environment from environment.yml.
-torch>=1.13,<2.6
-torch-geometric>=2.3,<2.6
-PyYAML>=6.0,<7.0
-numpy>=1.23,<3.0
-pandas>=1.5,<3.0
-scikit-learn>=1.2,<2.0
